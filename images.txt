@@ -57,4 +57,5 @@
 #nacos/nacos-server:v2.5.3
 #zlmediakit/zlmediakit:master
 #tdengine/tdengine:latest
-suoten/protoforge:latest
+#suoten/protoforge:latest
+nginx:1.31.9
