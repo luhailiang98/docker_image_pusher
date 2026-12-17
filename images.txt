@@ -58,4 +58,5 @@
 #zlmediakit/zlmediakit:master
 #tdengine/tdengine:latest
 #suoten/protoforge:latest
-nginx:1.31.9
+#nginx:1.31.9
+ubuntu:22.04
